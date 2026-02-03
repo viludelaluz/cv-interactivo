@@ -8,4 +8,4 @@ Este es mi CV interactivo desarrollado con HTML, CSS, Bootstrap y jQuery.
 - HTML5 / CSS3
 
 ## Demo en vivo
-[Ver mi CV aquí](ENLACE_PENDIENTE)
+[Ver mi CV aquí](https://viludelaluz.github.io/cv-interactivo/)
